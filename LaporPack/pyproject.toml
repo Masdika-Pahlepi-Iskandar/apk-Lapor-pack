@@ -1,0 +1,20 @@
+[project]
+name = "lapor-pack"
+version = "1.0.0"
+description = "LAPOR PACK - aplikasi pengaduan fasilitas umum"
+requires-python = ">=3.10"
+dependencies = [
+    "flet>=1.1",
+    "flet-geolocator>=1.1",
+]
+
+[tool.flet]
+org = "id.laporpack"
+product = "LAPOR PACK"
+company = "LAPOR PACK"
+copyright = "LAPOR PACK"
+
+[tool.flet.android.permission]
+"android.permission.INTERNET" = true
+"android.permission.ACCESS_FINE_LOCATION" = true
+"android.permission.ACCESS_COARSE_LOCATION" = true
