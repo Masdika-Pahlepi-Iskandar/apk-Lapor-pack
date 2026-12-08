@@ -1,5 +1,5 @@
 name: Build APK
-
+# This workflow builds the APK for LAPOR-PACK using Flet and uploads it as an artifact.
 on:
   push:
   workflow_dispatch:
